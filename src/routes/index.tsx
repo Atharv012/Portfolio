@@ -13,13 +13,13 @@ import { ScrollToTop } from "@/components/ScrollToTop";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Alex Rivera — Designer & Developer Portfolio" },
+      { title: "Quadquor At — Developer Portfolio" },
       {
         name: "description",
         content:
-          "Portfolio of Alex Rivera — UI/UX designer and frontend engineer crafting fast, accessible digital products.",
+          "Portfolio of Atharv Chawra — Software Developer and Industrial engineer crafting fast, accessible digital products.",
       },
-      { property: "og:title", content: "Alex Rivera — Designer & Developer Portfolio" },
+      { property: "og:title", content: "Quadquor At — Designer & Developer Portfolio" },
       {
         property: "og:description",
         content: "Crafting fast, accessible, beautifully-typed digital products.",
@@ -46,7 +46,7 @@ function Index() {
           <Contact />
         </main>
         <footer className="border-t border-foreground/10 py-10 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Alex Rivera — Designed & built with care.
+          © {new Date().getFullYear()} Quadquor At — Designed & built with care.
         </footer>
         <ScrollToTop />
       </div>

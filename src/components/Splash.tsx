@@ -45,17 +45,17 @@ export function Splash({ onDone }: { onDone: () => void }) {
             transition={{ delay: 0.9 }}
             className="mt-10 flex items-center gap-5 text-white/70"
           >
-            <Github className="h-5 w-5 hover:text-[var(--neon)] transition" />
-            <Code2 className="h-5 w-5 hover:text-[var(--neon)] transition" />
-            <User className="h-5 w-5 hover:text-[var(--neon)] transition" />
+            <Github className="h-6 w-6 hover:text-[var(--neon)] transition" />
+            <Code2 className="h-6 w-6 hover:text-[var(--neon)] transition" />
+            <User className="h-6 w-6 hover:text-[var(--neon)] transition" />
           </motion.div>
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1.2 }}
-            className="mt-6 text-xs uppercase tracking-[0.3em] text-white/40"
+            className="mt-6 text-l uppercase tracking-[0.3em] text-white/40"
           >
-            Designed by Alex Rivera
+            Designed by quadquor
           </motion.p>
         </motion.div>
       )}

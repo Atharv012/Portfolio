@@ -2,8 +2,25 @@ import { motion } from "framer-motion";
 import { Github, Linkedin, Instagram, Download, ArrowUpRight, MapPin } from "lucide-react";
 import { useEffect, useState } from "react";
 import heroImg from "@/assets/hero-character.png";
+import hero from "@/assets/Portrait.png";
 
-const titles = ["UI/UX Designer", "Web Enthusiast", "Frontend Engineer", "Product Builder"];
+const titles = ["Software Developer Engineer", "Product Builder", "Industrial Engineer", "Automation & AI enthusiast"];
+
+// 1. Define your social media links here
+const socialLinks = [
+  {
+    Icon: Github,
+    href: "https://github.com/Atharv012",
+  },
+  {
+    Icon: Linkedin,
+    href: "https://www.linkedin.com/in/atharv_chawra?subAction=FOLLOW",
+  },
+  {
+    Icon: Instagram,
+    href: "https://instagram.com/at.harv_ra",
+  },
+];
 
 export function Hero() {
   const [i, setI] = useState(0);
@@ -36,8 +53,8 @@ export function Hero() {
               transition={{ duration: 0.7 }}
               className="text-5xl font-bold leading-[1.05] md:text-7xl"
             >
-              Hi, I'm <span className="italic font-light">Alex Rivera</span>
-            </motion.h1>
+              Hi, I'm <span className="italic font-light">Atharv Chawra</span>
+            </motion.h1>  
 
             <div className="mt-4 h-12 overflow-hidden text-2xl font-medium md:text-3xl">
               <motion.div
@@ -58,7 +75,7 @@ export function Hero() {
             </p>
 
             <div className="mt-6 flex flex-wrap gap-4 text-sm text-muted-foreground">
-              <span className="inline-flex items-center gap-1.5"><MapPin className="h-4 w-4" /> Lisbon, PT</span>
+              <span className="inline-flex items-center gap-1.5"><MapPin className="h-4 w-4" /> Narmadapuram, India</span>
               <span className="inline-flex items-center gap-1.5">
                 <span className="h-2 w-2 rounded-full bg-emerald-500" /> Open to collaborations
               </span>
@@ -72,7 +89,7 @@ export function Hero() {
                 Hire Me <ArrowUpRight className="h-4 w-4 transition group-hover:rotate-45" />
               </a>
               <a
-                href="#"
+                href="https://drive.google.com/file/d/1g5l2qkD_W9FiTPKKGdqUv2OzKtFH0QQQ/view?usp=sharing"
                 className="inline-flex items-center gap-2 rounded-full border border-foreground/20 px-6 py-3 text-sm font-medium transition hover:bg-foreground hover:text-background"
               >
                 <Download className="h-4 w-4" /> Download CV
@@ -82,10 +99,13 @@ export function Hero() {
             <div className="mt-10 flex items-center gap-5">
               <span className="text-xs uppercase tracking-widest text-muted-foreground">Follow me:</span>
               <div className="flex items-center gap-3">
-                {[Github, Linkedin, Instagram].map((Icon, idx) => (
+                {/* 2. Map through the new socialLinks array of objects */}
+                {socialLinks.map(({ Icon, href }, idx) => (
                   <a
                     key={idx}
-                    href="#"
+                    href={href}
+                    target="_blank"             // Opens link in a new tab
+                    rel="noopener noreferrer"   // Security best practice for target="_blank"
                     className="grid h-10 w-10 place-items-center rounded-full border border-foreground/10 bg-card transition hover:-translate-y-0.5 hover:border-foreground/40"
                   >
                     <Icon className="h-4 w-4" />
@@ -105,16 +125,15 @@ export function Hero() {
             <div className="relative overflow-hidden rounded-[2.5rem] border border-foreground/10 bg-gradient-to-br from-card to-secondary p-4">
               <div className="rounded-[2rem] bg-foreground/95 p-4">
                 <img
-                  src={heroImg}
-                  alt="Anime illustration of developer Alex"
+                  src={hero}
+                  alt="Anime illustration of developer quadquor"
                   width={1024}
                   height={1024}
                   className="mx-auto w-full max-w-sm"
                 />
               </div>
-              <div className="mt-3 flex items-center justify-between px-2 text-xs text-muted-foreground">
-                <span>@alexrivera</span>
-                <span>v3.0 — 2026</span>
+              <div className="mt-3 flex items-center justify-between px-2 text-s text-muted-foreground">
+                <span>@quadquor</span>
               </div>
             </div>
           </motion.div>

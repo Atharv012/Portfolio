@@ -1,22 +1,22 @@
 import { motion } from "framer-motion";
 import { Code2, GraduationCap, FolderKanban } from "lucide-react";
-import aboutImg from "@/assets/about-character.png";
+import aboutImg from "@/assets/about.jpg";
 
 const drivers = [
   {
     icon: Code2,
     title: "Languages",
-    body: "HTML, CSS, JavaScript, TypeScript, React, Node.",
+    body: "C++(Primary), Python, SQL",
   },
   {
     icon: GraduationCap,
     title: "Education",
-    body: "B.Sc. Computer Science — Tech Institute, '23.",
+    body: "B.Tech. Production & Industrial Engineer — IIT ROORKEE, '25",
   },
   {
     icon: FolderKanban,
-    title: "Projects",
-    body: "40+ shipped across SaaS, e-commerce & studios.",
+    title: "Tools & Tech",
+    body: "Autodesk Fusion 360, n8n, Git, Machine Learning, Agentic AI",
   },
 ];
 
@@ -37,9 +37,7 @@ export function About() {
         <div className="mt-16 grid grid-cols-1 gap-16 lg:grid-cols-[1.3fr_1fr] lg:items-start">
           <div>
             <p className="text-lg text-muted-foreground md:text-xl">
-              I've spent the last six years collaborating with founders, design studios and product
-              teams to ship interfaces that feel inevitable. My work lives at the intersection of
-              typography, motion and engineering rigor.
+              I am a Production and Industrial Engineer from IIT Roorkee with a strong foundation in software engineering and intelligent automation. I leverage a unique mix of algorithmic problem-solving, AI workflows, and Industrial design tools to build efficient, automated systems.
             </p>
             <p className="mt-4 text-base text-muted-foreground">
               I believe a great product is the sum of a thousand tiny decisions — and I treat each one

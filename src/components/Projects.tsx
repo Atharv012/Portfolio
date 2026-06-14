@@ -10,18 +10,24 @@ const projects = [
     title: "Pulse Analytics",
     desc: "A real-time analytics dashboard for indie SaaS founders with live charts and cohort insights.",
     tags: ["React", "Tailwind", "Supabase", "Recharts"],
+    github_link: "https://github.com/Atharv012",
+    demo_link: "https://github.com/Atharv012",
   },
   {
     img: p2,
     title: "Drift Commerce",
     desc: "A mobile-first headless commerce experience with playful micro-interactions.",
     tags: ["Next.js", "Stripe", "Framer Motion"],
+    github_link: "https://github.com/Atharv012",
+    demo_link: "https://github.com/Atharv012",
   },
   {
     img: p3,
     title: "Studio Folio",
     desc: "An editorial portfolio template for design studios — bold typography meets motion.",
     tags: ["TanStack", "Tailwind", "GSAP"],
+    github_link: "https://github.com/Atharv012",
+    demo_link: "https://github.com/Atharv012",
   },
 ];
 
@@ -75,13 +81,13 @@ export function Projects() {
                 </div>
                 <div className="mt-6 flex gap-2">
                   <a
-                    href="#"
+                    href={p.github_link}
                     className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-foreground/15 px-4 py-2 text-sm font-medium transition hover:bg-foreground hover:text-background"
                   >
                     <Github className="h-4 w-4" /> GitHub
                   </a>
                   <a
-                    href="#"
+                    href={p.demo_link}
                     className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-foreground px-4 py-2 text-sm font-medium text-background transition hover:opacity-90"
                   >
                     Live Demo <ExternalLink className="h-3.5 w-3.5" />

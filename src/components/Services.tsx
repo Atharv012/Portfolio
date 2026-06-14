@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Smartphone, Megaphone, Mail, ArrowUpRight } from "lucide-react";
+import { Code2, Smartphone, Megaphone, Mail, Workflow, ArrowUpRight } from "lucide-react";
 
 const services = [
   {
@@ -21,6 +21,11 @@ const services = [
     icon: Mail,
     title: "Email Marketing",
     desc: "Lifecycle flows, templates and automations that actually get opened.",
+  },
+  {
+    icon: Workflow,
+    title: "Business Automation Workflows",
+    desc: "Tedious, Repetative work handled smoothly."
   },
 ];
 

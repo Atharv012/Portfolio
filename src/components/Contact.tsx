@@ -10,6 +10,21 @@ const schema = z.object({
   message: z.string().trim().min(10, "Message is too short").max(1000),
 });
 
+const socialLinks = [
+  {
+    Icon: Github,
+    href: "https://github.com/Atharv012",
+  },
+  {
+    Icon: Linkedin,
+    href: "https://www.linkedin.com/in/atharv_chawra?subAction=FOLLOW",
+  },
+  {
+    Icon: Instagram,
+    href: "https://instagram.com/at.harv_ra",
+  },
+];
+
 export function Contact() {
   const [loading, setLoading] = useState(false);
 
@@ -52,9 +67,9 @@ export function Contact() {
 
             <div className="mt-10 space-y-4">
               {[
-                { icon: Mail, label: "alex@rivera.studio" },
-                { icon: Phone, label: "+351 912 345 678" },
-                { icon: MapPin, label: "Lisbon, Portugal" },
+                { icon: Mail, label: "quadquor.at@gmail.com" },
+                { icon: Phone, label: "+91 8770181847" },
+                { icon: MapPin, label: "Narmadapuram, India" },
               ].map((row) => (
                 <div key={row.label} className="flex items-center gap-4">
                   <div className="grid h-11 w-11 place-items-center rounded-xl bg-foreground text-background">
@@ -68,10 +83,12 @@ export function Contact() {
             <div className="mt-10">
               <p className="text-xs uppercase tracking-widest text-muted-foreground">Quick links</p>
               <div className="mt-4 flex items-center gap-3">
-                {[Github, Linkedin, Instagram].map((Icon, i) => (
-                  <a
-                    key={i}
-                    href="#"
+                {socialLinks.map(({Icon, href}, idx) => (
+                  <a 
+                    key={idx}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="grid h-11 w-11 place-items-center rounded-full border border-foreground/10 bg-card transition hover:-translate-y-0.5 hover:border-foreground/40"
                   >
                     <Icon className="h-4 w-4" />
