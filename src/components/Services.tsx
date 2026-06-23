@@ -13,16 +13,6 @@ const services = [
     desc: "Cross-platform mobile experiences with native-feeling motion and gestures.",
   },
   {
-    icon: Megaphone,
-    title: "Digital Marketing",
-    desc: "Landing pages and brand systems built to convert — without the bloat.",
-  },
-  {
-    icon: Mail,
-    title: "Email Marketing",
-    desc: "Lifecycle flows, templates and automations that actually get opened.",
-  },
-  {
     icon: Workflow,
     title: "Business Automation Workflows",
     desc: "Tedious, Repetative work handled smoothly."

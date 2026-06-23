@@ -1,33 +1,33 @@
 import { motion } from "framer-motion";
 import { Github, ExternalLink } from "lucide-react";
-import p1 from "@/assets/project-1.jpg";
-import p2 from "@/assets/project-2.jpg";
-import p3 from "@/assets/project-3.jpg";
+import meeshoMitraImg from "@/assets/project-meeshomitra.png";
+import portfolioOptImg from "@/assets/project-portfolio-optimization.png";
+import calibration3dImg from "@/assets/project-calibration-3d.png";
 
 const projects = [
   {
-    img: p1,
-    title: "Pulse Analytics",
-    desc: "A real-time analytics dashboard for indie SaaS founders with live charts and cohort insights.",
-    tags: ["React", "Tailwind", "Supabase", "Recharts"],
-    github_link: "https://github.com/Atharv012",
-    demo_link: "https://github.com/Atharv012",
+    img: meeshoMitraImg,
+    title: "MeeshoMitra",
+    desc: "An AI-powered conversational search system featuring a natural-language understanding pipeline and an embedding-based system to handle typos and multi-intent queries, boosting product discovery.",
+    tags: ["NLP", "Embeddings", "Express JS", "Node JS", "Python"],
+    github_link: "https://github.com/Atharv012/MeeshoMitra",
+    // demo_link: "https://github.com/Atharv012",
   },
   {
-    img: p2,
-    title: "Drift Commerce",
-    desc: "A mobile-first headless commerce experience with playful micro-interactions.",
-    tags: ["Next.js", "Stripe", "Framer Motion"],
-    github_link: "https://github.com/Atharv012",
-    demo_link: "https://github.com/Atharv012",
+    img: portfolioOptImg,
+    title: "Portfolio Optimization",
+    desc: "Risk analysis and decision-making system using Monte Carlo Simulation for efficient frontier analysis and Sharpe Ratio determination, processing thousands of simulations.",
+    tags: ["Python", "NumPy", "Pandas", "SciPy", "Monte Carlo"],
+    github_link: "https://github.com/Atharv012/Portfolio-Optimization",
+    // demo_link: "https://github.com/Atharv012",
   },
   {
-    img: p3,
-    title: "Studio Folio",
-    desc: "An editorial portfolio template for design studios — bold typography meets motion.",
-    tags: ["TanStack", "Tailwind", "GSAP"],
+    img: calibration3dImg,
+    title: "Multi-Camera Calibration & 3D Reconstruction",
+    desc: "A high-precision 3D reconstruction system utilizing camera parameter estimation, point cloud generation, and OpenCV/Open3D to model facial features in 3D space.",
+    tags: ["C++", "Python", "OpenCV", "Open3D", "Intel RealSense"],
     github_link: "https://github.com/Atharv012",
-    demo_link: "https://github.com/Atharv012",
+    // demo_link: "https://github.com/Atharv012",
   },
 ];
 
@@ -86,12 +86,12 @@ export function Projects() {
                   >
                     <Github className="h-4 w-4" /> GitHub
                   </a>
-                  <a
+                  {/* <a
                     href={p.demo_link}
                     className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-foreground px-4 py-2 text-sm font-medium text-background transition hover:opacity-90"
                   >
                     Live Demo <ExternalLink className="h-3.5 w-3.5" />
-                  </a>
+                  </a> */}
                 </div>
               </div>
             </motion.article>
